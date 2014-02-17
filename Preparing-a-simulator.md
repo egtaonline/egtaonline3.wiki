@@ -11,13 +11,14 @@ To use the web interface for run time configuration of your simulator, you to ne
         }
     }
 
+In this example, "Parm1", "Parm2", and "Parm3" become variables that can be modified in the web interface.  Note that all values will be converted to strings when rendering in the web interface, so although the above is a valid file, if you create a scheduler with these defaults, the simulations will actually be configured with "Parm1" equal to the string "23", rather than an integer.  The web interface will look for this file at the top of your simulator's folder hierarchy under the name "defaults.json".
+
+## Set up your run script
+
+Your simulator will be invoked by calling script/batch [simulation folder] [number of samples to gather], unless you request multiple nodes.
 
 
-  In this example, ':foo', and ':santa' become variables that can be modified in the web interface. The first 2 lines are required of all simulators subscribing to this interface, so as to alert the server that you want web access to the parameters.  The web interface will look for this file at the top of your hierarchy under the name simulation_spec.yaml.
-
-  ### Set up your run script
-
-  Your simulator will be invoked by calling script/batch [simulation folder] [number of samples to gather].  Accordingly, at the top folder of your simulator you should have a folder named script that contains a shell script named batch that sets up your simulation environment and takes these two command line arguments.  Here is an example of one such script:
+Accordingly, at the top folder of your simulator you should have a folder named script that contains a shell script named batch that sets up your simulation environment and takes these two command line arguments.  Here is an example of one such script:
 
       #!/bin/bash
 
