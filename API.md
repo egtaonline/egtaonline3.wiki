@@ -90,9 +90,120 @@ Adds the role with name _role_ and _count_ number of players to the scheduler wi
 
 ***
 
-    remove_role_api_v3_generic_scheduler POST   /api/v3/generic_schedulers/:id/remove_role(.:format)                    api/v3/generic_schedulers#remove_role
-               api_v3_generic_schedulers GET    /api/v3/generic_schedulers(.:format)                                    api/v3/generic_schedulers#index
-                                         POST   /api/v3/generic_schedulers(.:format)                                    api/v3/generic_schedulers#create
+### API Endpoint:
+
+/api/v3/generic_schedulers/:id/remove_role.json
+
+### HTTP Verb:
+
+POST 
+
+### Path variables: 
+
+Replace :id with the id of the scheduler to which you would like to add a role.
+
+### Parameters:
+
+role - the name of the role you want to remove.
+
+### Response on Success
+
+Status 204
+
+### Description:
+
+Removes the role with name _role_ from the scheduler with id = _:id_.
+
+***
+
+### API Endpoint:
+
+/api/v3/generic_schedulers
+
+### HTTP Verb:
+
+GET 
+
+### Response on Success
+
+The list of generic schedulers, status 200
+
+### Description:
+
+Gives you a list of available generic schedulers
+
+***
+
+### API Endpoint:
+
+/api/v3/generic_schedulers
+
+### HTTP Verb:
+
+POST 
+
+### Parameters:
+
+**For object creation, the JSON parameters are nested as indicated with indentation.**
+
+scheduler -
+  
+    simulator_id - the id of the simulator for which you wish to make a scheduler.
+  
+    name -  the name for the scheduler.
+ 
+    active - true or false, specifying whether the scheduler is initially active.
+
+    process_memory - the amount of memory in MB that your simulations need.
+
+    size - the number of players for the scheduler.
+
+    time_per_observation - the time you require to take a single observation.
+          
+    observations_per_simulation - the number of observations to take per simulation run.
+
+    nodes - the number of nodes required to run one of your simulations.
+
+    default_observation_requirement: the number of observations to take of a profile in the absence of a specific request.
+
+    configuration - a JSON representation that sets all the run-time parameters for this scheduler.
+
+### Response on Success
+
+The created scheduler, status 201
+
+### Description:
+
+Allows you to programmatically create a scheduler.  In its current incarnation, this feature is probably more trouble than it is worth.
+
+***
+
+### API Endpoint:
+
+/api/v3/generic_schedulers/:id.json
+
+### HTTP Verb:
+
+GET 
+
+### Path variables: 
+
+Replace :id with the id of the scheduler that you wish to get.
+
+### Parameters:
+
+granularity - if specified as 'with_requirements', the scheduler returned will include its scheduling requirements, i.e. which profiles it is scheduling, and how many observations are requested.
+
+### Response on Success
+
+The scheduler you requested, status 200
+
+### Description:
+
+Gives you a JSON representation of the requested scheduler.
+
+***
+
                 api_v3_generic_scheduler GET    /api/v3/generic_schedulers/:id(.:format)                                api/v3/generic_schedulers#show
                                          PATCH  /api/v3/generic_schedulers/:id(.:format)                                api/v3/generic_schedulers#update
                                          PUT    /api/v3/generic_schedulers/:id(.:format)                                api/v3/generic_schedulers#update
