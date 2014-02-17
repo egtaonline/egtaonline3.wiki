@@ -1,0 +1,1 @@
+You can do quite a bit with EGTAOnline programmatically through its HTTP-based API.  You can access these using wget or the like, but it's probably easiest if you get familiar with a library for making http requests in the language of your choice, such as [requests for python](https://pypi.python.org/pypi/requests).
