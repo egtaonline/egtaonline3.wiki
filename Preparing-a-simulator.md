@@ -15,7 +15,7 @@ In this example, "Parm1", "Parm2", and "Parm3" become variables that can be modi
 
 ## Set up your run script
 
-Your simulator will be invoked by calling script/batch [simulation folder] [number of samples to gather], unless you request [multiple nodes](https://github.com/bcassell/egtaonline3/wiki/Do-I-need-multiple-nodes%3F).  Accordingly, at the top folder of your simulator you should have a folder named script that contains a shell script named batch that sets up your simulation environment and takes these two command line arguments.  Here is an example of one such script:
+Your simulator will be invoked by calling script/batch [simulation folder] [number of observations to gather], unless you request [multiple nodes](https://github.com/bcassell/egtaonline3/wiki/Do-I-need-multiple-nodes%3F).  Accordingly, at the top folder of your simulator you should have a folder named script that contains a shell script named batch that sets up your simulation environment and takes these two command line arguments.  Here is an example of one such script:
 
     #!/bin/bash
 
