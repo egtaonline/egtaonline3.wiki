@@ -204,10 +204,81 @@ Gives you a JSON representation of the requested scheduler.
 
 ***
 
-                api_v3_generic_scheduler GET    /api/v3/generic_schedulers/:id(.:format)                                api/v3/generic_schedulers#show
-                                         PATCH  /api/v3/generic_schedulers/:id(.:format)                                api/v3/generic_schedulers#update
-                                         PUT    /api/v3/generic_schedulers/:id(.:format)                                api/v3/generic_schedulers#update
-                                         DELETE /api/v3/generic_schedulers/:id(.:format)                                api/v3/generic_schedulers#destroy
+### API Endpoint:
+
+/api/v3/generic_schedulers/:id.json
+
+### HTTP Verb:
+
+PATCH or PUT 
+
+### Path variables: 
+
+Replace :id with the id of the scheduler that you wish to update.
+
+### Parameters:
+
+The same parameters and nesting as in scheduler creation, but you don't have to specify any fields that you are not updating.
+
+### Response on Success
+
+The scheduler you updated, status 204
+
+### Description:
+
+Updates the scheduler with id = _:id_, using the data provided in the _scheduler_ parameter.
+
+***
+
+### API Endpoint:
+
+/api/v3/generic_schedulers/:id.json
+
+### HTTP Verb:
+
+DELETE
+
+### Path variables: 
+
+Replace :id with the id of the scheduler that you wish to destroy.
+
+### Response on Success
+
+Status 204
+
+### Description:
+
+Deletes the scheduler with id = _:id_.
+
+## Simulators
+
+### API Endpoint:
+
+/api/v3/simulators/:id/add_strategy.json
+
+### HTTP Verb:
+
+POST 
+
+### Path variables: 
+
+Replace :id with the id of the simulator to which you would like to add a strategy.
+
+### Parameters:
+
+role - the name of the role to which you want to add the strategy.
+
+strategy - the name of the strategy that you want to add.
+
+### Response on Success
+
+Status 204
+
+### Description:
+
+Adds the strategy with name _strategy_ to the role named _role_ on the simulator with id = _:id_.
+
+***
            add_strategy_api_v3_simulator POST   /api/v3/simulators/:id/add_strategy(.:format)                           api/v3/simulators#add_strategy
         remove_strategy_api_v3_simulator POST   /api/v3/simulators/:id/remove_strategy(.:format)                        api/v3/simulators#remove_strategy
                add_role_api_v3_simulator POST   /api/v3/simulators/:id/add_role(.:format)                               api/v3/simulators#add_role
