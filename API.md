@@ -279,10 +279,87 @@ Status 204
 Adds the strategy with name _strategy_ to the role named _role_ on the simulator with id = _:id_.
 
 ***
-           add_strategy_api_v3_simulator POST   /api/v3/simulators/:id/add_strategy(.:format)                           api/v3/simulators#add_strategy
-        remove_strategy_api_v3_simulator POST   /api/v3/simulators/:id/remove_strategy(.:format)                        api/v3/simulators#remove_strategy
-               add_role_api_v3_simulator POST   /api/v3/simulators/:id/add_role(.:format)                               api/v3/simulators#add_role
-            remove_role_api_v3_simulator POST   /api/v3/simulators/:id/remove_role(.:format)                            api/v3/simulators#remove_role
+
+### API Endpoint:
+
+/api/v3/simulators/:id/remove_strategy.json
+
+### HTTP Verb:
+
+POST 
+
+### Path variables: 
+
+Replace :id with the id of the simulator from which you would like to remove a strategy.
+
+### Parameters:
+
+role - the name of the role from which you want to remove the strategy.
+
+strategy - the name of the strategy that you want to remove.
+
+### Response on Success
+
+Status 204
+
+### Description:
+
+Removes the strategy with name _strategy_ from the role named _role_ on the simulator with id = _:id_.  **Be careful with this call because it destroys data of profiles that use the strategy!**
+
+***
+
+### API Endpoint:
+
+/api/v3/simulators/:id/add_role.json
+
+### HTTP Verb:
+
+POST 
+
+### Path variables: 
+
+Replace :id with the id of the simulator to which you would like to add a role.
+
+### Parameters:
+
+role - the name of the role you want to add to the simulator.
+
+### Response on Success
+
+Status 204
+
+### Description:
+
+Adds the role with name _role_ to the simulator with id = _:id_.
+
+***
+
+### API Endpoint:
+
+/api/v3/simulators/:id/remove_role.json
+
+### HTTP Verb:
+
+POST 
+
+### Path variables:
+
+Replace :id with the id of the simulator from which you would like to remove a role.
+
+### Parameters:
+
+role - the name of the role you want to remove from the simulator.
+
+### Response on Success
+
+Status 204
+
+### Description:
+
+Removes the role with name _role_ from the simulator with id = _:id_.  **Be careful with this call because it will destroy the data of profiles that use this role, which might be all of the data from this simulator!**
+
+***
+
                        api_v3_simulators GET    /api/v3/simulators(.:format)                                            api/v3/simulators#index
                         api_v3_simulator GET    /api/v3/simulators/:id(.:format)                                        api/v3/simulators#show
                 add_strategy_api_v3_game POST   /api/v3/games/:id/add_strategy(.:format)                                api/v3/games#add_strategy
