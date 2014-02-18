@@ -1,5 +1,11 @@
 You can do quite a bit with EGTAOnline programmatically through its HTTP-based API.  You can access these using wget or the like, but it's probably easiest if you get familiar with a library for making http requests in the language of your choice, such as [requests for python](https://pypi.python.org/pypi/requests).
 
+[Generic Schedulers](https://github.com/bcassell/egtaonline3/wiki/API#wiki-generic-schedulers)
+[Simulators](https://github.com/bcassell/egtaonline3/wiki/API#wiki-simulators)
+[Games](https://github.com/bcassell/egtaonline3/wiki/API#wiki-games)
+[Profiles](https://github.com/bcassell/egtaonline3/wiki/API#wiki-profiles)
+[Schedulers](https://github.com/bcassell/egtaonline3/wiki/API#wiki-schedulers)
+
 # Authentication
 
 For now, come ask me how to authenticate, until a more robust system is in place.
