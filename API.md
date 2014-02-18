@@ -360,8 +360,46 @@ Removes the role with name _role_ from the simulator with id = _:id_.  **Be care
 
 ***
 
-                       api_v3_simulators GET    /api/v3/simulators(.:format)                                            api/v3/simulators#index
-                        api_v3_simulator GET    /api/v3/simulators/:id(.:format)                                        api/v3/simulators#show
+### API Endpoint:
+
+/api/v3/simulators
+
+### HTTP Verb:
+
+GET 
+
+### Response on Success
+
+The list of simulators, status 200
+
+### Description:
+
+Gives you a list of available simulators
+
+***
+
+### API Endpoint:
+
+/api/v3/simulators/:id.json
+
+### HTTP Verb:
+
+GET 
+
+### Path variables: 
+
+Replace :id with the id of the simulator that you wish to get.
+
+### Response on Success
+
+The simulator you requested, status 200
+
+### Description:
+
+Gives you a JSON representation of the requested simulator.
+
+***
+
                 add_strategy_api_v3_game POST   /api/v3/games/:id/add_strategy(.:format)                                api/v3/games#add_strategy
              remove_strategy_api_v3_game POST   /api/v3/games/:id/remove_strategy(.:format)                             api/v3/games#remove_strategy
                     add_role_api_v3_game POST   /api/v3/games/:id/add_role(.:format)                                    api/v3/games#add_role
