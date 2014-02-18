@@ -1,1 +1,1 @@
-Welcome to the EGTAOnline wiki.  Click on pages for the meat.
+Welcome to the EGTAOnline wiki.  Click on Pages for the meat.
