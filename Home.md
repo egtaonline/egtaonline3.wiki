@@ -1,1 +1,1 @@
-Welcome to the egtaonline3 wiki!
+Welcome to the EGTAOnline wiki.  Click on pages for the meat.
