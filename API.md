@@ -100,7 +100,7 @@ POST
 
 ### Path variables: 
 
-Replace :id with the id of the scheduler to which you would like to add a role.
+Replace :id with the id of the scheduler from which you would like to remove a role.
 
 ### Parameters:
 
@@ -398,12 +398,118 @@ The simulator you requested, status 200
 
 Gives you a JSON representation of the requested simulator.
 
+## Games
+
+### API Endpoint:
+
+/api/v3/games/:id/add_strategy.json
+
+### HTTP Verb:
+
+POST 
+
+### Path variables: 
+
+Replace :id with the id of the game to which you would like to add a strategy.
+
+### Parameters:
+
+role - the name of the role to which you want to add the strategy.
+
+strategy - the name of the strategy that you want to add.
+
+### Response on Success
+
+Status 204
+
+### Description:
+
+Adds the strategy with name _strategy_ to the role named _role_ on the game with id = _:id_.
+
 ***
 
-                add_strategy_api_v3_game POST   /api/v3/games/:id/add_strategy(.:format)                                api/v3/games#add_strategy
-             remove_strategy_api_v3_game POST   /api/v3/games/:id/remove_strategy(.:format)                             api/v3/games#remove_strategy
-                    add_role_api_v3_game POST   /api/v3/games/:id/add_role(.:format)                                    api/v3/games#add_role
-                 remove_role_api_v3_game POST   /api/v3/games/:id/remove_role(.:format)                                 api/v3/games#remove_role
+### API Endpoint:
+
+/api/v3/games/:id/remove_strategy.json
+
+### HTTP Verb:
+
+POST 
+
+### Path variables: 
+
+Replace :id with the id of the game from which you would like to remove a strategy.
+
+### Parameters:
+
+role - the name of the role from which you want to remove the strategy.
+
+strategy - the name of the strategy that you want to remove.
+
+### Response on Success
+
+Status 204
+
+### Description:
+
+Removes the strategy with name _strategy_ from the role named _role_ on the game with id = _:id_.
+
+***
+
+### API Endpoint:
+
+/api/v3/games/:id/add_role.json
+
+### HTTP Verb:
+
+POST 
+
+### Path variables: 
+
+Replace :id with the id of the game to which you would like to add a role.
+
+### Parameters:
+
+role - the name of the role you want to add.
+
+count - the number of players for to put in that role.
+
+### Response on Success
+
+The role that you added, status 204
+
+### Description:
+
+Adds the role with name _role_ and _count_ number of players to the game with id = _:id_.
+
+***
+
+### API Endpoint:
+
+/api/v3/games/:id/remove_role.json
+
+### HTTP Verb:
+
+POST 
+
+### Path variables: 
+
+Replace :id with the id of the game from which you would like to remove a role.
+
+### Parameters:
+
+role - the name of the role you want to remove.
+
+### Response on Success
+
+Status 204
+
+### Description:
+
+Removes the role with name _role_ from the game with id = _:id_.
+
+***
+
                             api_v3_games GET    /api/v3/games(.:format)                                                 api/v3/games#index
                              api_v3_game GET    /api/v3/games/:id(.:format)                                             api/v3/games#show
                           api_v3_profile GET    /api/v3/profiles/:id(.:format)                                          api/v3/profiles#show
