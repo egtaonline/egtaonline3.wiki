@@ -24,7 +24,7 @@ Replace :id with the id of the scheduler to which you wish to add a profile.
 
 assignment - the assignment of the profile you want to add.  Look at existing profiles to figure out the format for assignments.
 
-count - the number of observations requested
+count - the number of observations requested.
 
 ### Response on Success
 
@@ -54,7 +54,7 @@ profile_id - the id of the profile you wish to remove.
 
 ### Response on Success
 
-Status 204
+Status 204.
 
 ### Description:
 
@@ -82,7 +82,7 @@ count - the number of players for to put in that role.
 
 ### Response on Success
 
-The role that you added, status 204
+The role that you added, status 204.
 
 ### Description:
 
@@ -126,11 +126,11 @@ GET
 
 ### Response on Success
 
-The list of generic schedulers, status 200
+The list of generic schedulers, status 200.
 
 ### Description:
 
-Gives you a list of available generic schedulers
+Gives you a list of available generic schedulers.
 
 ***
 
@@ -170,7 +170,7 @@ scheduler -
 
 ### Response on Success
 
-The created scheduler, status 201
+The created scheduler, status 201.
 
 ### Description:
 
@@ -196,7 +196,7 @@ granularity - if specified as 'with_requirements', the scheduler returned will i
 
 ### Response on Success
 
-The scheduler you requested, status 200
+The scheduler you requested, status 200.
 
 ### Description:
 
@@ -222,7 +222,7 @@ The same parameters and nesting as in scheduler creation, but you don't have to 
 
 ### Response on Success
 
-The scheduler you updated, status 204
+The scheduler you updated, status 204.
 
 ### Description:
 
@@ -244,7 +244,7 @@ Replace :id with the id of the scheduler that you wish to destroy.
 
 ### Response on Success
 
-Status 204
+Status 204.
 
 ### Description:
 
@@ -272,7 +272,7 @@ strategy - the name of the strategy that you want to add.
 
 ### Response on Success
 
-Status 204
+Status 204.
 
 ### Description:
 
@@ -300,7 +300,7 @@ strategy - the name of the strategy that you want to remove.
 
 ### Response on Success
 
-Status 204
+Status 204.
 
 ### Description:
 
@@ -326,7 +326,7 @@ role - the name of the role you want to add to the simulator.
 
 ### Response on Success
 
-Status 204
+Status 204.
 
 ### Description:
 
@@ -352,7 +352,7 @@ role - the name of the role you want to remove from the simulator.
 
 ### Response on Success
 
-Status 204
+Status 204.
 
 ### Description:
 
@@ -370,11 +370,11 @@ GET
 
 ### Response on Success
 
-The list of simulators, status 200
+The list of simulators, status 200.
 
 ### Description:
 
-Gives you a list of available simulators
+Gives you a list of available simulators.
 
 ***
 
@@ -392,7 +392,7 @@ Replace :id with the id of the simulator that you wish to get.
 
 ### Response on Success
 
-The simulator you requested, status 200
+The simulator you requested, status 200.
 
 ### Description:
 
@@ -420,7 +420,7 @@ strategy - the name of the strategy that you want to add.
 
 ### Response on Success
 
-Status 204
+Status 204.
 
 ### Description:
 
@@ -448,7 +448,7 @@ strategy - the name of the strategy that you want to remove.
 
 ### Response on Success
 
-Status 204
+Status 204.
 
 ### Description:
 
@@ -476,7 +476,7 @@ count - the number of players for to put in that role.
 
 ### Response on Success
 
-The role that you added, status 204
+The role that you added, status 204.
 
 ### Description:
 
@@ -502,7 +502,7 @@ role - the name of the role you want to remove.
 
 ### Response on Success
 
-Status 204
+Status 204.
 
 ### Description:
 
@@ -510,7 +510,104 @@ Removes the role with name _role_ from the game with id = _:id_.
 
 ***
 
-                            api_v3_games GET    /api/v3/games(.:format)                                                 api/v3/games#index
-                             api_v3_game GET    /api/v3/games/:id(.:format)                                             api/v3/games#show
-                          api_v3_profile GET    /api/v3/profiles/:id(.:format)                                          api/v3/profiles#show
-                        api_v3_scheduler GET    /api/v3/schedulers/:id(.:format)                                        api/v3/schedulers#show
+### API Endpoint:
+
+/api/v3/games
+
+### HTTP Verb:
+
+GET 
+
+### Response on Success
+
+The list of games, status 200.
+
+### Description:
+
+Gives you a list of available games.
+
+***
+
+### API Endpoint:
+
+/api/v3/games/:id.json
+
+### HTTP Verb:
+
+GET 
+
+### Path variables: 
+
+Replace :id with the id of the game that you wish to get.
+
+### Parameters:
+
+granularity - the requested level of detail for the game json.  There are 4 options:
+* structure - returns the game information but no profile information.
+* summary - returns the game information and profiles with aggregated payoffs.
+* observations - returns the game information and profiles with data aggregated at the observation level.
+* full - returns the game information and profiles with complete observation information.
+
+### Response on Success
+
+The game you requested, status 200.
+
+### Description:
+
+Gives you a JSON representation of the requested game.
+
+## Profiles
+
+### API Endpoint:
+
+/api/v3/profiles/:id.json
+
+### HTTP Verb:
+
+GET 
+
+### Path variables: 
+
+Replace :id with the id of the profile that you wish to get.
+
+### Parameters:
+
+granularity - the requested level of detail for the game json.  There are 4 options:
+* structure - returns the profile information but no payoff information.
+* summary - returns the profile information and aggregated payoffs.
+* observations - returns the profile information and payoff data aggregated at the observation level.
+* full - returns the profile information and complete observation information.
+
+### Response on Success
+
+The profile you requested, status 200.
+
+### Description:
+
+Gives you a JSON representation of the requested profile.
+
+## Schedulers
+
+### API Endpoint:
+
+/api/v3/schedulers/:id.json
+
+### HTTP Verb:
+
+GET 
+
+### Path variables: 
+
+Replace :id with the id of the scheduler that you wish to get.
+
+### Parameters:
+
+granularity - if specified as 'with_requirements', the scheduler returned will include its scheduling requirements, i.e. which profiles it is scheduling, and how many observations are requested.
+
+### Response on Success
+
+The scheduler you requested, status 200.
+
+### Description:
+
+Gives you a JSON representation of the requested scheduler.
