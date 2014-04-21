@@ -558,6 +558,9 @@ granularity - the requested level of detail for the game json.  There are 4 opti
 * observations - returns the game information and profiles with data aggregated at the observation level.
 * full - returns the game information and profiles with complete observation information.
 
+adjusted - whether the returned json will use payoffs adjusted by control variates.  Defaults to 'false'.
+* true - will use adjusted payoff values, representing them as 'payoff' to ensure compatibility with existing scripts
+
 ### Response on Success
 
 The game you requested, status 200.
@@ -587,6 +590,9 @@ granularity - the requested level of detail for the game json.  There are 4 opti
 * summary - returns the profile information and aggregated payoffs.
 * observations - returns the profile information and payoff data aggregated at the observation level.
 * full - returns the profile information and complete observation information.
+
+adjusted - whether the returned json will use payoffs adjusted by control variates.  Defaults to 'false'.
+* true - will use adjusted payoff values, representing them as 'payoff' to ensure compatibility with existing scripts
 
 ### Response on Success
 
