@@ -11,4 +11,4 @@ You will need to know the password on the server in order to deploy.  If you nee
 bundle exec cap deploy:migrate
 ```
 
-Occasionally, the application server, puma, will fail during deploy.  If this happens, (in progress)
+Occasionally, the application server, puma, will fail during deploy.  If this happens, you will need to [get puma started again](), which is, regrettably, a multistep process.
