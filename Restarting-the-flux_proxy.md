@@ -1,4 +1,4 @@
-The connection to Flux will be lost or broken.  The first thing to try is to reauthenticate through the web page.  If you cannot connect through the webpage, or you can connect but you still receive errors from the flux_proxy, or simulations cease being updated, you will need to restart the flux_proxy on the server.
+The connection to Flux can be lost or broken, potentially requiring you to restart the flux_proxy on the server.  The first thing to try is simply to reauthenticate through the web page.  If you cannot connect through the webpage, or you can connect but you still receive errors from the flux_proxy, or simulations cease being updated, you will need to restart the flux_proxy on the server.
 To do this, log into the server as the deployment user.  First, determine if the flux_proxy is running with:
 
 ```
