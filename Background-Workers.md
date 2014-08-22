@@ -1,4 +1,5 @@
-Background processing is coordinated using the [sidekiq background processing library](https://github.com/mperham/sidekiq) and [Foreman](https://github.com/ddollar/foreman).  Foreman is used to create services that work with [Ubuntu Upstart](http://upstart.ubuntu.com), so that they can be easily started, stop, and restarted.  Specifically, all background processing can be stopped with
+Background processing is coordinated using the [sidekiq background processing library](https://github.com/mperham/sidekiq) and [Foreman](https://github.com/ddollar/foreman). You can view the current state of the background processors at /background_workers on the web site.
+Foreman is used to create services that work with [Ubuntu Upstart](http://upstart.ubuntu.com), so that they can be easily started, stop, and restarted.  Specifically, all background processing can be stopped with
 
 ```
 sudo stop sidekiq
