@@ -1,0 +1,1 @@
+Sometimes jobs get stuck in a particular state on Flux.  When this happens, nothing the server can do will remedy the situation and you will need to log into Flux over ssh to deal with the problem directly.
