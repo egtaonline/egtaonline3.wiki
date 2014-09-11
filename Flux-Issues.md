@@ -24,4 +24,4 @@ qdel [id of the stuck job]
 
 and the server will eventually queue the simulation up again.  Note: if there are still a large number of simulations queued up under our allocation, the new simulations may be once again queued up in the general queue.
 
-If the jobs are instead queued under our allocation, and have been queued for a long time, see [https://cac.engin.umich.edu](https://cac.engin.umich.edu) or email [hpc-support@umich.edu](hpc-support@umich.edu) to find out what the problem could be.
+If the jobs are instead queued under our allocation, and have been queued for a long time, see [http://cac.engin.umich.edu](http://cac.engin.umich.edu) or email [hpc-support@umich.edu](hpc-support@umich.edu) to find out what the problem could be.
