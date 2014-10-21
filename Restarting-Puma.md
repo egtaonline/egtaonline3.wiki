@@ -20,7 +20,7 @@ rm /home/deployment/egtaonline3/shared/sockets/*
 Next, on your development machine, run:
 
 ```
-be cap puma:start
+bundle exec cap puma:start
 ```
 
 Wait about 60 seconds, then go to the website to ensure that puma has started up and is serving the application.
