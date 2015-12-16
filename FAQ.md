@@ -1,3 +1,5 @@
+**PLEASE CHECK THE TROUBLESHOOTING SECTION FIRST AND SEE IF YOUR PROBLEM GETS RESOLVED.**
+
 **Q:** The queues seemed to have stopped and no workers are running. What do I do?  
 **A:** Log into the deployment server and run `sudo stop sidekiq` and `sudo start sidekiq`. This restarts the sidekiq service. If this doesn't work, there may be an issue with the flux proxy.
 
