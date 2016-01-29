@@ -17,7 +17,13 @@ Next, we need to remove the control files, since they will prevent puma from res
 rm /home/deployment/egtaonline3/shared/sockets/*
 ```
 
-Next, on your development machine, from the project directory(`/home/deployment/egtaonline3/current` on the server) run:
+Next, switch to the project directory.
+
+```
+cd /home/deployment/egtaonline3/current
+```
+
+Then restart the server by running the following command.
 
 ```
 bundle exec cap puma:start
