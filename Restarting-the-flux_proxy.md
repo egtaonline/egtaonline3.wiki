@@ -19,3 +19,9 @@ ruby flux_proxy.rb &
 ```
 
 Now go the egtaonline homepage and authenticate the Flux connection as usual.
+
+Alternatively, the following one line should do it behind ssh
+
+```
+ssh deployment@egtaonline.eecs.umich.edu 'sudo pkill -9f flux && cd /home/deployment/egtaonline3/flux_proxy && ruby flux_proxy.rb &'
+```
