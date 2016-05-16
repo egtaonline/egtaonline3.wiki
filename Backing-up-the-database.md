@@ -1,5 +1,5 @@
 You should ensure that the database has been backed up regularly. In order to manually take a backup, execute the following command:
-* `sudo -u postgres pg_dump -Fc egtaonline3_production > /z/new_dump.compressed`
+* `sudo -u postgres pg_dump -Fc egtaonline3_production > "/z/$(date +'%Y_%m_%d_%H_%M_%S').dump.compressed"`
 
 This saves a copy of the current db to /z. Remember that this takes several hours to run, so keep the time to run this. To restore the database from a compressed dump file, execute the following:
 
