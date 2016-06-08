@@ -28,3 +28,13 @@ Egtaonline uses rails's ActiveRecord with a postgres backend. This means you can
 $ bundle exec rails c
 irb> User.create!(email: <email>, password: <password>, password_confirmation: <password>, admin: true, approved: true)
 ```
+
+## Development Troubleshooting
+
+After migrating the development database, nearly all of the spec tests may fail. If this occurs, try running:
+
+```
+$ bundle exec rake db:test:prepare
+```
+
+This will rebuild the test database.
